@@ -6,7 +6,7 @@ Current Status:
 
 
 
-As Of 12/22/26 I have decided i will restartup this project since i have a actrual place to host this now (my own server lol)
+As Of 12/22/26 I am now debating bring this project back
 
 heres a song also about why i am no longer doing this https://youtu.be/llqWTJGUFeE?si=MpHkDLnYoP_B31wX
 

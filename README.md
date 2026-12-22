@@ -5,10 +5,10 @@ Current Status:
 ---[{Idea}](https://scratch.mit.edu/discuss/post/5755789)---[{Plan}](/google.com)---[{Creation}](/google.com)---{Changes}---{**DEAD**}---{Complete}
 
 
-THIS PROJECT IS NOW UNUSABLE AS I WILL NOT BE REUPLOADING THE ISO. HAVE A GOOD DAY!
+
+As Of 12/22/26 I have decided i will restartup this project since i have a actrual place to host this now (my own server lol)
 
 heres a song also about why i am no longer doing this https://youtu.be/llqWTJGUFeE?si=MpHkDLnYoP_B31wX
-
 
 
 **How To Download* 
